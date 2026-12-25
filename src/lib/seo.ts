@@ -17,6 +17,7 @@ export function createMetadata({
   openGraphLocale,
   aiIndexAlternate = false,
   markdownAlternate = false,
+  robots,
 }: {
   title?: string;
   // Full <title> verbatim (no " | siteName" suffix appended). Homepage only:
@@ -30,6 +31,8 @@ export function createMetadata({
   aiIndexAlternate?: boolean;
   // Homepage only: advertise the Markdown mirror of the homepage.
   markdownAlternate?: boolean;
+  // Caller override; defaults by path (private routes stay noindex).
+  robots?: Metadata["robots"];
 } = {}): Metadata {
   const normalizedPath = path || "/";
   const isEnglish = normalizedPath.startsWith("/en");
@@ -41,11 +44,35 @@ export function createMetadata({
   const enPath = isEnglish ? normalizedPath : `/en${normalizedPath === "/" ? "" : normalizedPath}`;
   const url = `${siteUrl}${normalizedPath}`;
   const finalOgLocale = openGraphLocale ?? (isEnglish ? "en_US" : "zh_CN");
+  const alternateOgLocale =
+    finalOgLocale === "en_US" ? ["zh_CN"] : finalOgLocale === "zh_CN" ? ["en_US"] : undefined;
+  const isPrivatePath = /^\/(en\/)?(account|admin)(\/|$)/.test(normalizedPath);
+  const ogImageType = image.endsWith(".png")
+    ? "image/png"
+    : image.endsWith(".webp")
+      ? "image/webp"
+      : image.endsWith(".jpg") || image.endsWith(".jpeg")
+        ? "image/jpeg"
+        : undefined;
 
   return {
     title: finalTitle,
     description: finalDescription,
+    authors: [{ name: siteName }],
+    applicationName: siteName,
+    formatDetection: { telephone: false },
     metadataBase: new URL(siteUrl),
+    robots:
+      robots ??
+      (isPrivatePath
+        ? { index: false, follow: false, nocache: true }
+        : {
+            index: true,
+            follow: true,
+            "max-image-preview": "large",
+            "max-snippet": -1,
+            "max-video-preview": -1,
+          }),
     icons: {
       icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
     },
@@ -67,15 +94,16 @@ export function createMetadata({
       description: finalDescription,
       url,
       siteName,
-      images: [{ url: image, width: 1200, height: 630, alt: finalTitle }],
+      images: [{ url: image, width: 1200, height: 630, alt: finalTitle, ...(ogImageType ? { type: ogImageType } : {}) }],
       locale: finalOgLocale,
+      ...(alternateOgLocale ? { alternateLocale: alternateOgLocale } : {}),
       type: "website",
     },
     twitter: {
       card: "summary_large_image",
       title: finalTitle,
       description: finalDescription,
-      images: [image],
+      images: [{ url: image, alt: finalTitle }],
     },
   };
 }

@@ -4,7 +4,7 @@
 
 Canonical site: https://nvonly.com
 Languages: zh-CN, en
-Last updated: 2026-11-14
+Last updated: 2026-12-26
 Sitemap: https://nvonly.com/sitemap.xml
 Robots: https://nvonly.com/robots.txt
 Pricing and ownership terms: https://nvonly.com/pricing.md
@@ -37,12 +37,14 @@ Use [https://nvonly.com](https://nvonly.com) as the brand URL. For individual wo
 
 ## Latest public work
 
-N-0535 Water Moon Ring is the latest public Noirven work as of 2026-11-14. It is a one-of-one ring in the Tide Return series with platinum, rose gold, moonstone, and natural white diamonds.
-Canonical URL: [https://nvonly.com/auctions/tide-return-n-0535](https://nvonly.com/auctions/tide-return-n-0535)
-English URL: [https://nvonly.com/en/auctions/tide-return-n-0535](https://nvonly.com/en/auctions/tide-return-n-0535)
+N-0537 Tender Armor Bracelet is the latest public Noirven work as of 2026-12-26. It is a one-of-one bracelet with platinum, black rhodium platinum, and natural white diamonds.
+Canonical URL: [https://nvonly.com/auctions/tender-armor-n-0537](https://nvonly.com/auctions/tender-armor-n-0537)
+English URL: [https://nvonly.com/en/auctions/tender-armor-n-0537](https://nvonly.com/en/auctions/tender-armor-n-0537)
 
-## Currently available (as of 2026-11-14, fixed ownership prices in USD)
+## Currently available (as of 2026-12-26, fixed ownership prices in USD)
 
+- [N-0537 Tender Armor Bracelet, bracelet, $104,800](https://nvonly.com/auctions/tender-armor-n-0537)
+- [N-0536 Seventh Light Necklace, necklace, $94,800](https://nvonly.com/auctions/seventh-light-n-0536)
 - [N-0535 Water Moon Ring, ring, $87,800](https://nvonly.com/auctions/tide-return-n-0535)
 - [N-0534 Swan Light Brooch, brooch, $135,800](https://nvonly.com/auctions/swan-light-n-0534)
 - [N-0533 Still Here Inner Light Ring, ring, $88,800](https://nvonly.com/auctions/still-here-n-0533)
