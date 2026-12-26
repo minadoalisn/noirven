@@ -86,7 +86,7 @@ export function createMetadata({
       types: {
         "application/rss+xml": "/feed.xml",
         ...(aiIndexAlternate ? { "application/json": "/ai-index.json" } : {}),
-        ...(markdownAlternate ? { "text/markdown": "/index.md" } : {}),
+        ...(markdownAlternate ? { "text/markdown": isEnglish ? "/en/index.md" : "/index.md" } : {}),
       },
     },
     openGraph: {

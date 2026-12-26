@@ -7,6 +7,7 @@ export const metadata = createMetadata({
     "Noirven is a one-of-one luxury jewelry auction. Every work is numbered, exists once, is never copied or reissued, and belongs to a story series. Works are listed with a fixed ownership price in US dollars and sold through a seven-day auction page in Chinese and English.",
   path: "/en",
   aiIndexAlternate: true,
+  markdownAlternate: true,
 });
 
 export default function Page() {
