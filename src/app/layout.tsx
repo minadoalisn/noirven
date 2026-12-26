@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { createMetadata } from "@/lib/seo";
@@ -25,6 +25,10 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = createMetadata();
+
+export const viewport: Viewport = {
+  themeColor: "#fbfaf6",
+};
 
 export default function RootLayout({
   children,
