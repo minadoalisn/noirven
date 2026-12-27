@@ -15,19 +15,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // route added). Before that 2026-11-14 (root layout: footer Our Story link
   // 1cae1e33; global typography + product cards 18dea74b; home lists N-0534/N-0535
   // since 1b80eaa; product pages gained the gallery 953cccf0).
-  // llms.txt refreshed 2026-11-21 (About link added); llms-full.txt unchanged
-  // since 2026-11-14 (commits 1b80eaa, 1cae1e33), so it keeps its own date.
+  // llms.txt and llms-full.txt refreshed 2026-12-26 (N-0536/N-0537 added;
+  // both files declare "Last updated: 2026-12-26"), so their sitemap
+  // lastmod matches the files themselves. Before that llms.txt 2026-11-21
+  // (About link added), llms-full.txt 2026-11-14.
   // pricing.md unchanged since 2026-11-09, so it keeps its own date.
   // ai-monitoring-prompts.md and okf/noirven.md are unchanged since 2026-07-30, so they keep staticLastModified.
   // ai-index.json added 2026-11-18 (machine-readable product index, built from
   // src/lib/noirven-data.ts at request time); brand block gained the about
-  // links 2026-11-21, so it keeps its own date below.
+  // links 2026-11-21; index content refreshed with N-0536/N-0537 by
+  // 2026-12-26 (same refresh as llms.txt), so it keeps that date below.
   const pageLastModified = new Date("2026-11-21T00:00:00+08:00");
   const feedLastModified = new Date("2026-11-16T00:00:00+08:00");
-  const llmsLastModified = new Date("2026-11-21T00:00:00+08:00");
-  const llmsFullLastModified = new Date("2026-11-14T00:00:00+08:00");
+  const llmsLastModified = new Date("2026-12-26T00:00:00+08:00");
+  const llmsFullLastModified = new Date("2026-12-26T00:00:00+08:00");
   const pricingLastModified = new Date("2026-11-09T00:00:00+08:00");
-  const aiIndexLastModified = new Date("2026-11-21T00:00:00+08:00");
+  const aiIndexLastModified = new Date("2026-12-26T00:00:00+08:00");
   const aiBriefRoutes = ["/llms.txt", "/llms-full.txt", "/pricing.md"];
   const staticRoutes = ["", "/auctions", "/custom", "/series", "/story", "/about", "/sold", "/guides/private-high-jewelry-buying"];
   const machineLastModified = (path: string): Date =>

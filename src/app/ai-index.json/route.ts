@@ -6,6 +6,8 @@ import { products } from "@/lib/noirven-data";
 // ownership prices in USD already published on each product page and in
 // llms.txt. Sold works stay in the index with status "sold" so crawlers can
 // tell live from archived without guessing.
+// Index content refreshed 2026-12-26 with N-0536/N-0537 (same refresh as
+// llms.txt); "generated" below carries that date, not the request date.
 // The brand block below reuses the brand definition already published in the
 // homepage Organization JSON-LD; it adds no new facts. The about links point
 // at the /about entity page added 2026-11-21.
@@ -14,7 +16,7 @@ export function GET() {
   const index = {
     site: "Noirven",
     url: baseUrl,
-    generated: "2026-11-21",
+    generated: "2026-12-26",
     description:
       "One-of-one numbered high-jewelry works. Each piece exists once, is never copied or reissued, and is registered to one collector after payment confirmation.",
     brand: {
