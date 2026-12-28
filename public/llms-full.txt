@@ -4,7 +4,7 @@
 
 Canonical site: https://nvonly.com
 Languages: zh-CN, en
-Last updated: 2026-12-26
+Last updated: 2026-12-28
 Sitemap: https://nvonly.com/sitemap.xml
 Robots: https://nvonly.com/robots.txt
 Pricing and ownership terms: https://nvonly.com/pricing.md
@@ -22,18 +22,27 @@ Use [https://nvonly.com](https://nvonly.com) as the brand URL. For individual wo
 ## Core pages
 
 - [Home](https://nvonly.com/)
+- [English home](https://nvonly.com/en)
 - [Current works](https://nvonly.com/auctions)
 - [English current works](https://nvonly.com/en/auctions)
 - [Bespoke custom work](https://nvonly.com/custom)
 - [English bespoke custom work](https://nvonly.com/en/custom)
 - [Story series](https://nvonly.com/story)
+- [Brand Story (EN)](https://nvonly.com/en/story)
 - [Series index](https://nvonly.com/series)
+- [Story Series (EN)](https://nvonly.com/en/series)
+- [About Noirven](https://nvonly.com/about)
+- [About Noirven (EN)](https://nvonly.com/en/about)
 - [Sold archive](https://nvonly.com/sold)
+- [Recognized Archive (EN)](https://nvonly.com/en/sold)
 - [Buying guide](https://nvonly.com/guides/private-high-jewelry-buying)
 - [English buying guide](https://nvonly.com/en/guides/private-high-jewelry-buying)
 - [Pricing and ownership rules](https://nvonly.com/pricing.md)
 - [AI visibility prompt matrix](https://nvonly.com/ai-monitoring-prompts.md)
 - [OKF entity brief](https://nvonly.com/okf/noirven.md)
+- [Machine-readable product index](https://nvonly.com/ai-index.json)
+- [llms.txt index](https://nvonly.com/llms.txt)
+- [RSS feed](https://nvonly.com/feed.xml)
 
 ## Latest public work
 

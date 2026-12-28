@@ -3,7 +3,7 @@
 > Noirven (nvonly.com) is a private high-jewelry brand publishing one-of-one, numbered ultra-luxury works: each piece exists once, is never copied or reissued, and is registered to one collector after payment confirmation.
 
 URL: https://nvonly.com
-Last updated: 2026-12-26
+Last updated: 2026-12-28
 Languages: zh-CN, en
 Category: Luxury jewelry / custom jewelry (one-of-one numbered works)
 Sitemap: https://nvonly.com/sitemap.xml
@@ -34,10 +34,17 @@ Machine-readable product index: https://nvonly.com/ai-index.json
 - [Custom (bespoke)](https://nvonly.com/custom)
 - [Custom (EN)](https://nvonly.com/en/custom)
 - [Story](https://nvonly.com/story)
+- [Brand Story (EN)](https://nvonly.com/en/story)
 - [Series](https://nvonly.com/series)
+- [Story Series (EN)](https://nvonly.com/en/series)
 - [About Noirven](https://nvonly.com/about)
+- [About Noirven (EN)](https://nvonly.com/en/about)
 - [Sold archive](https://nvonly.com/sold)
+- [Recognized Archive (EN)](https://nvonly.com/en/sold)
+- [私人高珠宝购买指南](https://nvonly.com/guides/private-high-jewelry-buying)
+- [Private High Jewelry Buying Guide (EN)](https://nvonly.com/en/guides/private-high-jewelry-buying)
 - [English](https://nvonly.com/en)
+- [RSS feed](https://nvonly.com/feed.xml)
 - [Machine-readable pricing and ownership](https://nvonly.com/pricing.md)
 - [AI visibility prompt matrix](https://nvonly.com/ai-monitoring-prompts.md)
 - [OKF entity brief](https://nvonly.com/okf/noirven.md)
