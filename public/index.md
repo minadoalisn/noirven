@@ -44,5 +44,11 @@ Noirven（nvonly.com，诺梵高奢）是一家独一无二的高级珠宝拍卖
 - [英文版](https://nvonly.com/en)
 - [机器可读产品索引](https://nvonly.com/ai-index.json)
 - [定价与归属条款](https://nvonly.com/pricing.md)
+- [关于 Noirven](https://nvonly.com/about)
+- [私人高珠宝购买指南](https://nvonly.com/guides/private-high-jewelry-buying)
+- [llms.txt 索引](https://nvonly.com/llms.txt)
+- [llms-full.txt 完整简报](https://nvonly.com/llms-full.txt)
+- [RSS 订阅](https://nvonly.com/feed.xml)
+- [站点地图](https://nvonly.com/sitemap.xml)
 
-最后更新：2026-11-25
+最后更新：2026-12-29

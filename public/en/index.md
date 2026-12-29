@@ -40,5 +40,11 @@ Sold works stay visible in the archive with their sold status.
 - [Chinese version](https://nvonly.com/)
 - [Machine-readable product index](https://nvonly.com/ai-index.json)
 - [Pricing and ownership terms](https://nvonly.com/pricing.md)
+- [About Noirven](https://nvonly.com/en/about)
+- [Private High Jewelry Buying Guide](https://nvonly.com/en/guides/private-high-jewelry-buying)
+- [llms.txt index](https://nvonly.com/llms.txt)
+- [llms-full.txt full brief](https://nvonly.com/llms-full.txt)
+- [RSS feed](https://nvonly.com/feed.xml)
+- [Sitemap](https://nvonly.com/sitemap.xml)
 
-Last updated: 2026-12-26
+Last updated: 2026-12-29
