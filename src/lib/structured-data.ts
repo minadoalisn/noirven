@@ -1,3 +1,4 @@
+import { getSevenDayCycleEnd } from "@/lib/format";
 import type { Product } from "@/lib/types";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://nvonly.com";
@@ -171,7 +172,11 @@ export function productPageJsonLd({
           availability: product.status === "sold" ? "https://schema.org/OutOfStock" : "https://schema.org/InStock",
           itemCondition: "https://schema.org/NewCondition",
           seller: { "@id": organizationId },
-          priceValidUntil: product.endsAt.slice(0, 10),
+          // Match the visible seven-day cycle end shown on the page;
+          // endsAt itself is a seed date in a past cycle.
+          priceValidUntil: getSevenDayCycleEnd(product.endsAt)
+            .toISOString()
+            .slice(0, 10),
         },
       },
     ],
