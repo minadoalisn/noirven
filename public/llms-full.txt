@@ -4,7 +4,7 @@
 
 Canonical site: https://nvonly.com
 Languages: zh-CN, en
-Last updated: 2026-12-28
+Last updated: 2027-01-01
 Sitemap: https://nvonly.com/sitemap.xml
 Robots: https://nvonly.com/robots.txt
 Pricing and ownership terms: https://nvonly.com/pricing.md
@@ -27,6 +27,8 @@ Use [https://nvonly.com](https://nvonly.com) as the brand URL. For individual wo
 - [English current works](https://nvonly.com/en/auctions)
 - [Bespoke custom work](https://nvonly.com/custom)
 - [English bespoke custom work](https://nvonly.com/en/custom)
+- [Custom markdown mirror](https://nvonly.com/custom.md)
+- [Custom markdown mirror (EN)](https://nvonly.com/en/custom.md)
 - [Story series](https://nvonly.com/story)
 - [Brand Story (EN)](https://nvonly.com/en/story)
 - [Series index](https://nvonly.com/series)
