@@ -15,27 +15,29 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // route added). Before that 2026-11-14 (root layout: footer Our Story link
   // 1cae1e33; global typography + product cards 18dea74b; home lists N-0534/N-0535
   // since 1b80eaa; product pages gained the gallery 953cccf0).
-  // llms.txt and llms-full.txt refreshed 2027-01-01 (custom.md mirrors
-  // linked; both files declare "Last updated: 2027-01-01"), so their sitemap
+  // llms.txt and llms-full.txt refreshed 2027-01-03 (series.md mirrors
+  // linked; both files declare "Last updated: 2027-01-03"), so their sitemap
   // lastmod matches the files themselves. Before that 2026-12-26
   // (N-0536/N-0537 added); before that llms.txt 2026-11-21
   // (About link added), llms-full.txt 2026-11-14.
   // pricing.md unchanged since 2026-11-09, so it keeps its own date.
   // ai-monitoring-prompts.md and okf/noirven.md are unchanged since 2026-07-30, so they keep staticLastModified.
-  // Markdown mirrors: index.md / en/index.md refreshed 2027-01-02 (custom
+  // Markdown mirrors: index.md / en/index.md refreshed 2027-01-03 (series
   // mirror links added, files declare that date); custom.md / en/custom.md
-  // added 2027-01-01 (files declare that date). All four join the sitemap
-  // 2027-01-02 so discovery matches llms.txt.
+  // added 2027-01-01 (files declare that date); series.md / en/series.md
+  // added 2027-01-03 (files declare that date). All six are in the sitemap
+  // so discovery matches llms.txt.
   // ai-index.json added 2026-11-18 (machine-readable product index, built from
   // src/lib/noirven-data.ts at request time); brand block gained the about
   // links 2026-11-21; index content refreshed with N-0536/N-0537 by
   // 2026-12-26 (same refresh as llms.txt), so it keeps that date below.
   const pageLastModified = new Date("2026-11-21T00:00:00+08:00");
   const feedLastModified = new Date("2026-11-16T00:00:00+08:00");
-  const llmsLastModified = new Date("2027-01-01T00:00:00+08:00");
-  const llmsFullLastModified = new Date("2027-01-01T00:00:00+08:00");
+  const llmsLastModified = new Date("2027-01-03T00:00:00+08:00");
+  const llmsFullLastModified = new Date("2027-01-03T00:00:00+08:00");
   const pricingLastModified = new Date("2026-11-09T00:00:00+08:00");
-  const indexMdLastModified = new Date("2027-01-02T00:00:00+08:00");
+  const indexMdLastModified = new Date("2027-01-03T00:00:00+08:00");
+  const seriesMdLastModified = new Date("2027-01-03T00:00:00+08:00");
   const customMdLastModified = new Date("2027-01-01T00:00:00+08:00");
   const aiIndexLastModified = new Date("2026-12-26T00:00:00+08:00");
   const aiBriefRoutes = ["/llms.txt", "/llms-full.txt", "/pricing.md"];
@@ -53,6 +55,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
               ? indexMdLastModified
               : path === "/custom.md" || path === "/en/custom.md"
                 ? customMdLastModified
+                : path === "/series.md" || path === "/en/series.md"
+                  ? seriesMdLastModified
                 : staticLastModified;
   const machineReadableRoutes: MetadataRoute.Sitemap = [
     ...aiBriefRoutes,
@@ -63,6 +67,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/en/index.md",
     "/custom.md",
     "/en/custom.md",
+    "/series.md",
+    "/en/series.md",
   ].map((path) => ({
     url: `${baseUrl}${path}`,
     lastModified: machineLastModified(path),

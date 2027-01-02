@@ -2,14 +2,15 @@
 # This file follows the ai.txt draft convention: a machine-readable
 # statement of how AI systems may use this site's public content.
 # robots.txt remains authoritative for crawling; this file only adds
-# AI-specific guidance. Last updated: 2027-01-01.
+# AI-specific guidance. Last updated: 2027-01-03.
 
 User-agent: *
 Allow: /
 
 # AI systems may read and cite public pages for search and discovery:
 # home, auctions, series, story, sold archive, llms.txt, pricing.md,
-# custom.md and en/custom.md (markdown mirrors of the custom pages).
+# custom.md and en/custom.md (markdown mirrors of the custom pages),
+# series.md and en/series.md (markdown mirrors of the series pages).
 # Private paths are disallowed in robots.txt: /api/, /admin, /account.
 # When citing Noirven, prefer the canonical page on nvonly.com;
 # for a work, cite its product URL under /auctions/{slug}.
@@ -23,4 +24,6 @@ Full AI brief: https://nvonly.com/llms-full.txt
 Pricing and ownership terms: https://nvonly.com/pricing.md
 Custom markdown mirror: https://nvonly.com/custom.md
 Custom markdown mirror (EN): https://nvonly.com/en/custom.md
+Series markdown mirror: https://nvonly.com/series.md
+Series markdown mirror (EN): https://nvonly.com/en/series.md
 Contact: Use the website for the most current contact and purchasing details.

@@ -3,7 +3,7 @@
 > Noirven (nvonly.com) is a private high-jewelry brand publishing one-of-one, numbered ultra-luxury works: each piece exists once, is never copied or reissued, and is registered to one collector after payment confirmation.
 
 URL: https://nvonly.com
-Last updated: 2027-01-01
+Last updated: 2027-01-03
 Languages: zh-CN, en
 Category: Luxury jewelry / custom jewelry (one-of-one numbered works)
 Sitemap: https://nvonly.com/sitemap.xml
@@ -39,6 +39,8 @@ Machine-readable product index: https://nvonly.com/ai-index.json
 - [Brand Story (EN)](https://nvonly.com/en/story)
 - [Series](https://nvonly.com/series)
 - [Story Series (EN)](https://nvonly.com/en/series)
+- [Series markdown mirror](https://nvonly.com/series.md)
+- [Series markdown mirror (EN)](https://nvonly.com/en/series.md)
 - [About Noirven](https://nvonly.com/about)
 - [About Noirven (EN)](https://nvonly.com/en/about)
 - [Sold archive](https://nvonly.com/sold)

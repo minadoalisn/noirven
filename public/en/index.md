@@ -37,6 +37,7 @@ Sold works stay visible in the archive with their sold status.
 - [Custom page markdown mirror](https://nvonly.com/en/custom.md)
 - [Brand Story](https://nvonly.com/en/story)
 - [Story Series](https://nvonly.com/en/series)
+- [Story Series markdown mirror](https://nvonly.com/en/series.md)
 - [Recognized Archive](https://nvonly.com/en/sold)
 - [Chinese version](https://nvonly.com/)
 - [Machine-readable product index](https://nvonly.com/ai-index.json)
@@ -48,4 +49,4 @@ Sold works stay visible in the archive with their sold status.
 - [RSS feed](https://nvonly.com/feed.xml)
 - [Sitemap](https://nvonly.com/sitemap.xml)
 
-Last updated: 2027-01-02
+Last updated: 2027-01-03
